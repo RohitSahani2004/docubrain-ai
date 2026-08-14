@@ -1,0 +1,4 @@
+.env
+docubrain_db/
+company_docs/.env
+__pycache__/

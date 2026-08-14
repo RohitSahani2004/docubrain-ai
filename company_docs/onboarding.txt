@@ -1,0 +1,3 @@
+Day 1: New hires must report to the HR desk at 9:30 AM for laptop collection and ID card creation.
+IT Setup: Install Slack, Jira, and Zoom on your laptop. Connect to the 'Corp-Secure' Wi-Fi network.
+Mentorship: Every new joinee is assigned a 'Buddy' for the first 30 days to help with cultural integration.

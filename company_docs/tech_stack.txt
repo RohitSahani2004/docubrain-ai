@@ -1,0 +1,3 @@
+AWS S3 Buckets: The new production S3 bucket endpoint is 's3-prod-docubrain-2026'. Do not use the old 2024 bucket.
+Database: We use PostgreSQL 15 for all transactional data. MongoDB is strictly for logging analytics.
+API Keys: Never hardcode API keys. Always use AWS Secrets Manager or .env files.
